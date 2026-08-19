@@ -165,7 +165,7 @@ func hash32Len0to4(s []byte) uint32 {
 	b := uint32(0)
 	c := uint32(9)
 
-	for i := 0; i < len(s); i++ {
+	for i := range s {
 		v := int8(s[i])
 		b = b*c1 + uint32(v)
 		c ^= b

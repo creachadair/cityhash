@@ -12,7 +12,7 @@ func init() {
 	a := uint64(9)
 	b := uint64(777)
 
-	for i := 0; i < len(data); i++ {
+	for i := range data {
 		a += b
 		b += a
 		a = (a ^ (a >> 41)) * k0
