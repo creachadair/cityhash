@@ -30,4 +30,4 @@ jobs:
       with:
         go-version: ${{ matrix.go-version }}
         cache: false
-    - uses: creachadair/go-presubmit-action@4f7a734aa8275675a945fbf589734f8cf7dda58a # v2
+    - uses: creachadair/go-presubmit-action@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v2
